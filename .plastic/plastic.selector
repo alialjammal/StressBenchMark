@@ -1,0 +1,4 @@
+repository "Cloud Repositories/Stresser Benchmarking tool@2474068496520@cloud"
+  path "/"
+    br "/main"
+    co "/main"
